@@ -46,7 +46,7 @@ compute notes, and [`references.md`](references.md) for the full reading list.
 ### Tier 1 — Foundations: *describe an interface rigorously*
 | # | Project | Core skill | Compute |
 |---|---------|-----------|---------|
-| 1 | [PPI interface fingerprint & hotspot map](tier1-foundations/01-ppi-interface-fingerprint.md) | MD + interface analysis + computational alanine scanning | CPU→light GPU |
+| 1 | [PPI interface fingerprint & hotspot map](tier1-foundations/01-ppi-interface-fingerprint.md) · **[runnable pipeline ▶](project-01-interface-fingerprint/)** | MD + interface analysis + computational alanine scanning | CPU→light GPU |
 | 2 | [Co-folding benchmark: can AF3/Boltz rank interfaces?](tier1-foundations/02-cofolding-benchmark.md) | Structure prediction, DockQ/pDockQ, honest benchmarking | GPU (inference) |
 
 ### Tier 2 — Free energy: *put a number on binding* (the GROMOS core)

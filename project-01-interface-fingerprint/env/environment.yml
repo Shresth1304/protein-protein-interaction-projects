@@ -1,0 +1,19 @@
+# Create the Python analysis environment:
+#   conda env create -f env/environment.yml && conda activate ppi
+# (GROMACS is usually a cluster module; install here only if you have no module.)
+name: ppi
+channels: [conda-forge]
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - matplotlib
+  - mdtraj
+  - mdanalysis
+  - biopython
+  - freesasa
+  - pyyaml
+  - pip
+  - pip:
+      - prodigy-prot
+  # - gromacs        # uncomment only if your cluster has no gromacs module

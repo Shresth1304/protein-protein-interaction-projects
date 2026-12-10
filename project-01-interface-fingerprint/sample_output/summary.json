@@ -1,0 +1,73 @@
+{
+  "n_frames": 1,
+  "interface_receptor_residues": 22,
+  "interface_ligand_residues": 19,
+  "n_contact_pairs": 43,
+  "bsa_A2_mean": 1562.9,
+  "bsa_A2_std": 0.0,
+  "top_contacts": [
+    {
+      "receptor_res": "LYS27/0",
+      "ligand_res": "TRP38/1",
+      "occupancy": 1.0,
+      "min_dist_nm": 0.38
+    },
+    {
+      "receptor_res": "LYS27/0",
+      "ligand_res": "THR42/1",
+      "occupancy": 1.0,
+      "min_dist_nm": 0.295
+    },
+    {
+      "receptor_res": "TRP35/0",
+      "ligand_res": "THR42/1",
+      "occupancy": 1.0,
+      "min_dist_nm": 0.402
+    },
+    {
+      "receptor_res": "TRP35/0",
+      "ligand_res": "GLY43/1",
+      "occupancy": 1.0,
+      "min_dist_nm": 0.391
+    },
+    {
+      "receptor_res": "ALA37/0",
+      "ligand_res": "GLY43/1",
+      "occupancy": 1.0,
+      "min_dist_nm": 0.342
+    },
+    {
+      "receptor_res": "ALA37/0",
+      "ligand_res": "TRP44/1",
+      "occupancy": 1.0,
+      "min_dist_nm": 0.342
+    },
+    {
+      "receptor_res": "SER38/0",
+      "ligand_res": "TRP44/1",
+      "occupancy": 1.0,
+      "min_dist_nm": 0.35
+    },
+    {
+      "receptor_res": "SER38/0",
+      "ligand_res": "VAL45/1",
+      "occupancy": 1.0,
+      "min_dist_nm": 0.431
+    },
+    {
+      "receptor_res": "SER38/0",
+      "ligand_res": "GLU46/1",
+      "occupancy": 1.0,
+      "min_dist_nm": 0.372
+    },
+    {
+      "receptor_res": "PHE56/0",
+      "ligand_res": "ASP35/1",
+      "occupancy": 1.0,
+      "min_dist_nm": 0.351
+    }
+  ],
+  "rmsf_written": false,
+  "hbonds_written": false,
+  "note": "single structure"
+}

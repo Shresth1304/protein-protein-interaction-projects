@@ -1,0 +1,10 @@
+# pip alternative to env/environment.yml (GROMACS still comes from a module)
+numpy
+pandas
+matplotlib
+mdtraj
+mdanalysis
+biopython
+freesasa
+pyyaml
+prodigy-prot

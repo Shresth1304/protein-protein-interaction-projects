@@ -1,0 +1,9 @@
+{
+  "structure": "complex.pdb",
+  "receptor_chain": "A",
+  "ligand_chain": "D",
+  "temperature_C": 25.0,
+  "dG_kcal_per_mol": -11.3,
+  "Kd_M": 5e-09,
+  "n_intermolecular_contacts": 68.0
+}

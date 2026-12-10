@@ -1,0 +1,19 @@
+# ---- System ----
+pdb_id: 1BRS            # barnase-barstar (classic PPI benchmark, rich SKEMPI data)
+# Leave receptor_chain/ligand_chain blank to auto-detect the interacting pair.
+receptor_chain:        # e.g. A
+ligand_chain:          # e.g. D
+
+# ---- Force field / water (must exist in your GROMACS install) ----
+force_field: amber99sb-ildn   # or gromos54a7, charmm36-jul2022
+water_model: tip3p            # amber->tip3p; gromos->spc; charmm->tip3p
+box_type: dodecahedron
+box_dist_nm: 1.0              # min solute-box distance
+salt_conc_M: 0.15            # physiological NaCl
+
+# ---- Simulation lengths (steps; dt = 2 fs) ----
+# 100 ps equilibration each; 100 ns production. Lower for a quick test.
+nvt_steps: 50000             # 100 ps
+npt_steps: 50000             # 100 ps
+prod_steps: 50000000         # 100 ns  (use 5000000 = 10 ns for a first test)
+temperature_K: 300
